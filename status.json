@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-29T20:21:14+00:00",
+ "updated": "2026-11-29T21:14:10+00:00",
  "mode": "tcp",
  "note": "рабочих на стадии 2 меньше 20 — откат на стадию 1",
  "checked": 6000,
- "tcp_alive": 1976,
+ "tcp_alive": 1940,
  "proxy_tested": 400,
- "proxy_alive": 15,
- "alive": 1976,
+ "proxy_alive": 16,
+ "alive": 1940,
  "kept": 150,
- "ru_in_sub": 84,
+ "ru_in_sub": 82,
  "ru_at_top": 10,
- "seconds": 116,
+ "seconds": 104,
  "sources": [
   {
    "src": "igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
@@ -59,7 +59,7 @@
   },
   {
    "src": "0xRadikal/Free-v2ray-Configs/main/top100.txt",
-   "bytes": 28074,
+   "bytes": 24585,
    "links": 100
   },
   {
@@ -81,71 +81,71 @@
   {
    "proto": "vless",
    "port": 443,
-   "ms": 684,
-   "tcp_ms": 684,
+   "ms": 666,
+   "tcp_ms": 666,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 443,
-   "ms": 688,
-   "tcp_ms": 688,
+   "ms": 672,
+   "tcp_ms": 672,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 8443,
-   "ms": 693,
-   "tcp_ms": 693,
+   "ms": 676,
+   "tcp_ms": 676,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 443,
-   "ms": 702,
-   "tcp_ms": 702,
+   "ms": 685,
+   "tcp_ms": 685,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 443,
-   "ms": 707,
-   "tcp_ms": 707,
+   "ms": 689,
+   "tcp_ms": 689,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 443,
-   "ms": 711,
-   "tcp_ms": 711,
+   "ms": 694,
+   "tcp_ms": 694,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 443,
-   "ms": 716,
-   "tcp_ms": 716,
+   "ms": 700,
+   "tcp_ms": 700,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 8443,
-   "ms": 720,
-   "tcp_ms": 720,
+   "ms": 704,
+   "tcp_ms": 704,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 443,
-   "ms": 725,
-   "tcp_ms": 725,
+   "ms": 709,
+   "tcp_ms": 709,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 443,
-   "ms": 730,
-   "tcp_ms": 730,
+   "ms": 713,
+   "tcp_ms": 713,
    "ru": true
   }
  ]
