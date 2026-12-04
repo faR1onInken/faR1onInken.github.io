@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-04T10:17:30+00:00",
- "mode": "proxy",
- "note": "",
+ "updated": "2026-12-04T11:22:21+00:00",
+ "mode": "tcp",
+ "note": "рабочих на стадии 2 меньше 20 — откат на стадию 1",
  "checked": 6000,
- "tcp_alive": 2856,
+ "tcp_alive": 3281,
  "proxy_tested": 400,
- "proxy_alive": 25,
- "alive": 2856,
- "kept": 45,
- "ru_in_sub": 20,
+ "proxy_alive": 11,
+ "alive": 3281,
+ "kept": 150,
+ "ru_in_sub": 150,
  "ru_at_top": 10,
- "seconds": 120,
+ "seconds": 110,
  "sources": [
   {
    "src": "igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
@@ -59,18 +59,18 @@
   },
   {
    "src": "0xRadikal/Free-v2ray-Configs/main/top100.txt",
-   "bytes": 30766,
+   "bytes": 30006,
    "links": 100
   },
   {
    "src": "0xRadikal/Free-v2ray-Configs/main/all/configs.txt",
-   "bytes": 3002520,
-   "links": 9596
+   "bytes": 3006032,
+   "links": 9608
   },
   {
    "src": "0xRadikal/Free-v2ray-Configs/main/protocols/vless.txt",
-   "bytes": 1002817,
-   "links": 3788
+   "bytes": 1004853,
+   "links": 3794
   },
   {
    "src": "https://github.com/Delta-Kronecker/V2ray-Config/raw/refs/heads/main/co",
@@ -81,71 +81,71 @@
   {
    "proto": "vless",
    "port": 80,
-   "ms": 213,
-   "tcp_ms": 213,
-   "ru": true
-  },
-  {
-   "proto": "vless",
-   "port": 8443,
-   "ms": 352,
-   "tcp_ms": 352,
-   "ru": true
-  },
-  {
-   "proto": "vless",
-   "port": 2095,
-   "ms": 357,
-   "tcp_ms": 357,
-   "ru": true
-  },
-  {
-   "proto": "vless",
-   "port": 2095,
-   "ms": 357,
-   "tcp_ms": 357,
-   "ru": true
-  },
-  {
-   "proto": "vless",
-   "port": 2095,
-   "ms": 357,
-   "tcp_ms": 357,
-   "ru": true
-  },
-  {
-   "proto": "vless",
-   "port": 2086,
-   "ms": 357,
-   "tcp_ms": 357,
-   "ru": true
-  },
-  {
-   "proto": "vless",
-   "port": 2086,
-   "ms": 368,
-   "tcp_ms": 368,
-   "ru": true
-  },
-  {
-   "proto": "vless",
-   "port": 2086,
-   "ms": 368,
-   "tcp_ms": 368,
-   "ru": true
-  },
-  {
-   "proto": "vless",
-   "port": 2087,
-   "ms": 370,
-   "tcp_ms": 370,
+   "ms": 121,
+   "tcp_ms": 121,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 443,
-   "ms": 372,
-   "tcp_ms": 372,
+   "ms": 170,
+   "tcp_ms": 170,
+   "ru": true
+  },
+  {
+   "proto": "vless",
+   "port": 443,
+   "ms": 173,
+   "tcp_ms": 173,
+   "ru": true
+  },
+  {
+   "proto": "vless",
+   "port": 443,
+   "ms": 180,
+   "tcp_ms": 180,
+   "ru": true
+  },
+  {
+   "proto": "vless",
+   "port": 2083,
+   "ms": 184,
+   "tcp_ms": 184,
+   "ru": true
+  },
+  {
+   "proto": "vless",
+   "port": 8443,
+   "ms": 187,
+   "tcp_ms": 187,
+   "ru": true
+  },
+  {
+   "proto": "vless",
+   "port": 443,
+   "ms": 194,
+   "tcp_ms": 194,
+   "ru": true
+  },
+  {
+   "proto": "vless",
+   "port": 2083,
+   "ms": 198,
+   "tcp_ms": 198,
+   "ru": true
+  },
+  {
+   "proto": "vless",
+   "port": 2053,
+   "ms": 202,
+   "tcp_ms": 202,
+   "ru": true
+  },
+  {
+   "proto": "vless",
+   "port": 443,
+   "ms": 205,
+   "tcp_ms": 205,
    "ru": true
   }
  ]
