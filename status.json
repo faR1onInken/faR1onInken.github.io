@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-13T06:40:44+00:00",
+ "updated": "2026-12-13T06:46:56+00:00",
  "mode": "proxy",
  "note": "",
  "checked": 6000,
- "tcp_alive": 2703,
+ "tcp_alive": 2683,
  "proxy_tested": 400,
- "proxy_alive": 22,
- "alive": 2703,
- "kept": 42,
+ "proxy_alive": 26,
+ "alive": 2683,
+ "kept": 46,
  "ru_in_sub": 20,
  "ru_at_top": 10,
- "seconds": 102,
+ "seconds": 108,
  "sources": [
   {
    "src": "igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
@@ -59,17 +59,17 @@
   },
   {
    "src": "0xRadikal/Free-v2ray-Configs/main/top100.txt",
-   "bytes": 33510,
+   "bytes": 29062,
    "links": 100
   },
   {
    "src": "0xRadikal/Free-v2ray-Configs/main/all/configs.txt",
-   "bytes": 3062716,
+   "bytes": 3062684,
    "links": 10033
   },
   {
    "src": "0xRadikal/Free-v2ray-Configs/main/protocols/vless.txt",
-   "bytes": 974141,
+   "bytes": 974149,
    "links": 3787
   },
   {
@@ -80,72 +80,72 @@
  "top": [
   {
    "proto": "vless",
-   "port": 2095,
-   "ms": 397,
-   "tcp_ms": 397,
+   "port": 2053,
+   "ms": 708,
+   "tcp_ms": 708,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 2096,
-   "ms": 403,
-   "tcp_ms": 403,
+   "ms": 713,
+   "tcp_ms": 713,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 2096,
-   "ms": 406,
-   "tcp_ms": 406,
+   "ms": 720,
+   "tcp_ms": 720,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 2096,
-   "ms": 409,
-   "tcp_ms": 409,
+   "ms": 725,
+   "tcp_ms": 725,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 2096,
-   "ms": 412,
-   "tcp_ms": 412,
+   "ms": 730,
+   "tcp_ms": 730,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 2096,
-   "ms": 414,
-   "tcp_ms": 414,
+   "ms": 736,
+   "tcp_ms": 736,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 2096,
-   "ms": 418,
-   "tcp_ms": 418,
+   "ms": 740,
+   "tcp_ms": 740,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 443,
-   "ms": 421,
-   "tcp_ms": 421,
-   "ru": true
-  },
-  {
-   "proto": "vless",
-   "port": 80,
-   "ms": 423,
-   "tcp_ms": 423,
+   "ms": 746,
+   "tcp_ms": 746,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 2083,
-   "ms": 424,
-   "tcp_ms": 424,
+   "ms": 751,
+   "tcp_ms": 751,
+   "ru": true
+  },
+  {
+   "proto": "vless",
+   "port": 443,
+   "ms": 756,
+   "tcp_ms": 756,
    "ru": true
   }
  ]
