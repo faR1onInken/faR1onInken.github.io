@@ -1,76 +1,76 @@
 {
- "updated": "2026-12-18T01:59:42+00:00",
+ "updated": "2026-12-18T08:01:35+00:00",
  "mode": "proxy",
  "note": "",
  "checked": 6000,
- "tcp_alive": 2343,
+ "tcp_alive": 2860,
  "proxy_tested": 400,
- "proxy_alive": 33,
- "alive": 2343,
- "kept": 53,
+ "proxy_alive": 52,
+ "alive": 2860,
+ "kept": 72,
  "ru_in_sub": 20,
  "ru_at_top": 10,
- "seconds": 109,
+ "seconds": 115,
  "sources": [
   {
    "src": "igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
-   "bytes": 183174,
-   "links": 570
+   "bytes": 929109,
+   "links": 3124
   },
   {
    "src": "nyeinkokoaung404/V2ray-Configs/main/Sub1.txt",
-   "bytes": 202776,
+   "bytes": 202960,
    "links": 580
   },
   {
    "src": "barry-far/V2ray-config/main/All_Configs_Sub.txt",
-   "bytes": 2108306,
-   "links": 8838
+   "bytes": 2109006,
+   "links": 8839
   },
   {
    "src": "barry-far/V2ray-config/main/Sub1.txt",
-   "bytes": 80457,
-   "links": 454
+   "bytes": 80749,
+   "links": 451
   },
   {
    "src": "barry-far/V2ray-config/main/Sub2.txt",
-   "bytes": 52631,
+   "bytes": 52691,
    "links": 500
   },
   {
    "src": "barry-far/V2ray-config/main/Sub3.txt",
-   "bytes": 48181,
+   "bytes": 48053,
    "links": 500
   },
   {
    "src": "barry-far/V2ray-config/main/Splitted-By-Protocol/vless.txt",
-   "bytes": 1368771,
-   "links": 5233
+   "bytes": 1370397,
+   "links": 5239
   },
   {
    "src": "MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt",
-   "bytes": 1254712,
-   "links": 3976
+   "bytes": 1244023,
+   "links": 3978
   },
   {
    "src": "MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/vless.txt",
-   "bytes": 40808,
-   "links": 122
+   "bytes": 36360,
+   "links": 105
   },
   {
    "src": "0xRadikal/Free-v2ray-Configs/main/top100.txt",
-   "bytes": 22870,
+   "bytes": 17956,
    "links": 100
   },
   {
    "src": "0xRadikal/Free-v2ray-Configs/main/all/configs.txt",
-   "bytes": 3398491,
-   "links": 11178
+   "bytes": 3455826,
+   "links": 11441
   },
   {
    "src": "0xRadikal/Free-v2ray-Configs/main/protocols/vless.txt",
-   "bytes": 963467,
-   "links": 3678
+   "bytes": 979202,
+   "links": 3731
   },
   {
    "src": "https://github.com/Delta-Kronecker/V2ray-Config/raw/refs/heads/main/co",
@@ -81,71 +81,71 @@
   {
    "proto": "vless",
    "port": 443,
-   "ms": 682,
-   "tcp_ms": 682,
+   "ms": 666,
+   "tcp_ms": 666,
    "ru": true
   },
   {
    "proto": "vless",
-   "port": 443,
-   "ms": 692,
-   "tcp_ms": 692,
-   "ru": true
-  },
-  {
-   "proto": "vless",
-   "port": 443,
-   "ms": 698,
-   "tcp_ms": 698,
+   "port": 8443,
+   "ms": 702,
+   "tcp_ms": 702,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 2053,
-   "ms": 709,
-   "tcp_ms": 709,
+   "ms": 712,
+   "tcp_ms": 712,
    "ru": true
   },
   {
    "proto": "vless",
-   "port": 2053,
-   "ms": 714,
-   "tcp_ms": 714,
-   "ru": true
-  },
-  {
-   "proto": "vless",
-   "port": 2053,
-   "ms": 719,
-   "tcp_ms": 719,
-   "ru": true
-  },
-  {
-   "proto": "vless",
-   "port": 2053,
-   "ms": 724,
-   "tcp_ms": 724,
+   "port": 2096,
+   "ms": 723,
+   "tcp_ms": 723,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 443,
-   "ms": 773,
-   "tcp_ms": 773,
+   "ms": 727,
+   "tcp_ms": 727,
+   "ru": true
+  },
+  {
+   "proto": "vless",
+   "port": 2087,
+   "ms": 729,
+   "tcp_ms": 729,
    "ru": true
   },
   {
    "proto": "vless",
    "port": 443,
-   "ms": 777,
-   "tcp_ms": 777,
+   "ms": 733,
+   "tcp_ms": 733,
    "ru": true
   },
   {
    "proto": "vless",
-   "port": 443,
-   "ms": 778,
-   "tcp_ms": 778,
+   "port": 8443,
+   "ms": 734,
+   "tcp_ms": 734,
+   "ru": true
+  },
+  {
+   "proto": "vless",
+   "port": 2087,
+   "ms": 738,
+   "tcp_ms": 738,
+   "ru": true
+  },
+  {
+   "proto": "vless",
+   "port": 2096,
+   "ms": 739,
+   "tcp_ms": 739,
    "ru": true
   }
  ]
